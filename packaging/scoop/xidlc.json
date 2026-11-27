@@ -1,16 +1,16 @@
 {
-    "version": "0.111.0",
+    "version": "0.113.0",
     "description": "XIDL compiler and multi-target code generator",
     "homepage": "https://github.com/xidl/xidl",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xidl/xidl/releases/download/v0.111.0/xidlc-x86_64-pc-windows-msvc.zip",
-            "hash": "7edc7cd686ead09700dc4f635fb614677c4a5d78288253ae16cc7ce490647b8c"
+            "url": "https://github.com/xidl/xidl/releases/download/v0.113.0/xidlc-x86_64-pc-windows-msvc.zip",
+            "hash": "02b7c203b2385a5b6816d0e4d76b70787dbd7b7bc252652c3d3c0ee0b6281929"
         },
         "arm64": {
-            "url": "https://github.com/xidl/xidl/releases/download/v0.111.0/xidlc-aarch64-pc-windows-msvc.zip",
-            "hash": "61362c2d44c5d93ee9d414102f701e563d22f36ef5589101c3a9c4fbbafc2a9e"
+            "url": "https://github.com/xidl/xidl/releases/download/v0.113.0/xidlc-aarch64-pc-windows-msvc.zip",
+            "hash": "7d8923f7ed0a2b908cf08eb0283494833fd9651c563d3ce5c241ca387435e121"
         }
     },
     "bin": "xidlc.exe",
