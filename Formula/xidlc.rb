@@ -1,8 +1,8 @@
 class Xidlc < Formula
   desc "XIDL compiler and multi-target code generator"
   homepage "https://github.com/xidl/xidl"
-  url "https://github.com/xidl/xidl/archive/refs/tags/v0.117.0.tar.gz"
-  sha256 "f70979e63f9bc9cbde5a2a62d131390c8e5014e236a5cf1d243d4ebb27053d31"
+  url "https://github.com/xidl/xidl/archive/refs/tags/v0.118.0.tar.gz"
+  sha256 "5f7dd8ba2eaf368c469fa20f6a3fea7e52f61c8314610bb23fb61fbcd9c1dfdc"
   license "Apache-2.0"
   head "https://github.com/xidl/xidl.git", branch: "master"
 
