@@ -1,0 +1,25 @@
+PackageIdentifier: xidl.xidlc
+PackageVersion: 0.119.0
+Installers:
+  - Architecture: x64
+    InstallerType: zip
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: xidlc.exe
+        PortableCommandAlias: xidlc
+    Commands:
+      - xidlc
+    InstallerUrl: https://github.com/xidl/xidl/releases/download/v0.119.0/xidlc-x86_64-pc-windows-msvc.zip
+    InstallerSha256: D5DE270ACC00DA59352B30534B3F56401CCE1CE6B6B2EC1FC4FD82ADD3225E02
+  - Architecture: arm64
+    InstallerType: zip
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: xidlc.exe
+        PortableCommandAlias: xidlc
+    Commands:
+      - xidlc
+    InstallerUrl: https://github.com/xidl/xidl/releases/download/v0.119.0/xidlc-aarch64-pc-windows-msvc.zip
+    InstallerSha256: E69EF370E8E86AAB93E6A7871C34E51E08089C258D83459296976A76DA69B8E7
+ManifestType: installer
+ManifestVersion: 1.12.0
